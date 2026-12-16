@@ -166,7 +166,7 @@ services:
   # PostgreSQL — control-plane metadata store
   # --------------------------------------------------------------------------
   postgres:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_DB: "${DB_NAME:-strumline}"
       POSTGRES_USER: "${DB_USER:-strumline}"
@@ -185,7 +185,7 @@ services:
   # Loki — bundled development log aggregation backend
   # --------------------------------------------------------------------------
   loki:
-    image: grafana/loki:3.7.10
+    image: grafana/loki:3.7.11
     command: [ "-config.file=/etc/loki/local-config.yaml" ]
     ports:
       - "127.0.0.1:3100:3100"
@@ -216,7 +216,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:13.3.1
+    image: grafana/grafana:13.3.2
     ports:
       - "127.0.0.1:3000:3000"
     environment:
