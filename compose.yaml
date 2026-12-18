@@ -202,7 +202,7 @@ services:
   # Grafana:    http://localhost:3000  (admin / admin)
   # --------------------------------------------------------------------------
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     command:
       - "--config.file=/etc/prometheus/prometheus.yml"
       - "--storage.tsdb.path=/prometheus"
@@ -216,7 +216,7 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:13.3.2
+    image: grafana/grafana:13.4.0
     ports:
       - "127.0.0.1:3000:3000"
     environment:
