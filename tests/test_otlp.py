@@ -15,15 +15,15 @@ import uvicorn
 from google.protobuf.json_format import MessageToDict
 from google.rpc.status_pb2 import Status
 from httpx2 import ASGITransport, AsyncClient
-from opentelemetry._logs import SeverityNumber
 from opentelemetry.exporter.otlp.proto.http import Compression
-from opentelemetry.exporter.otlp.proto.http._log_exporter import OTLPLogExporter
+from opentelemetry.exporter.otlp.proto.http.log_exporter import OTLPLogExporter
+from opentelemetry.logs import SeverityNumber
 from opentelemetry.proto.collector.logs.v1.logs_service_pb2 import (
     ExportLogsServiceRequest,
     ExportLogsServiceResponse,
 )
-from opentelemetry.sdk._logs import LoggerProvider
-from opentelemetry.sdk._logs.export import SimpleLogRecordProcessor
+from opentelemetry.sdk.logs import LoggerProvider
+from opentelemetry.sdk.logs.export import SimpleLogRecordProcessor
 from opentelemetry.sdk.resources import Resource
 
 from strumline.config import IngestSettings
