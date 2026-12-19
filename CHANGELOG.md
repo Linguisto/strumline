@@ -5,9 +5,10 @@ Each GitHub release uses the section for its version below.
 ## 1.0.3 — 2026-12-19
 
 - Updated FastAPI, HTTPX2, OpenTelemetry, Protobuf and other Python dependencies.
-- Updated the development Compose stack to PostgreSQL 19, Loki 3.7.11,
-  Prometheus 3.17.0 and Grafana 13.4.0. Migrate existing PostgreSQL 18 data
-  before switching the local database to 19. External databases are unaffected.
+- Our development Compose stack now uses PostgreSQL 19. Strumline still
+  supports PostgreSQL 18, and we recommend upgrading to PostgreSQL 19.
+- Updated Loki to 3.7.11, Prometheus to 3.17.0 and Grafana to 13.4.0 in the
+  development Compose stack.
 
 ## 1.0.2 — 2026-12-02
 
