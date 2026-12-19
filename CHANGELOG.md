@@ -4,6 +4,14 @@ All notable changes to Strumline are documented through GitHub releases. The
 release workflow generates per-commit notes from Conventional Commits with
 `git-cliff`; the human-readable summary for each release lives below.
 
+## 1.0.3 — 2026-12-19
+
+**Compose upgrade:** The bundled PostgreSQL image changed from 18 to 19. Back up existing databases and migrate the PostgreSQL 18 cluster before starting PostgreSQL 19 with existing data. Keep the image pinned to PostgreSQL 18 until migration is complete.
+
+- Updated FastAPI, HTTPX2, OpenTelemetry, Protobuf and other Python dependencies.
+- Updated Loki to 3.7.11, Prometheus to 3.17.0 and Grafana to 13.4.0.
+- Refreshed the Python 3.15 base image and GitHub Actions.
+
 ## 1.0.0 — 2026-10-01
 
 First stable release: a best-effort structured-logs collector that accepts
