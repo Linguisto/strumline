@@ -157,9 +157,9 @@ logic, integration for repository/service).
 
 Use [Conventional Commits](https://www.conventionalcommits.org/). Subject line
 under 72 characters, imperative mood. Breaking changes go in the body as
-`BREAKING CHANGE:`. Commit messages feed the changelog via `git-cliff`, so write
-them for a reader. The types `docs`, `test`, `style`, `build`, `ci`, and `chore`
-are skipped by the changelog generator.
+`BREAKING CHANGE:`. Before tagging a release, add a non-empty
+`## X.Y.Z — YYYY-MM-DD` section to `CHANGELOG.md`. Preview the GitHub release
+body with `python3 scripts/release_notes.py vX.Y.Z`.
 
 ## Migrations
 

@@ -50,7 +50,7 @@ only after the exact event marker is returned by Loki.
 
 ## Publication
 
-1. Review `CHANGELOG.md` and generated `git-cliff` notes.
+1. Preview the matching `CHANGELOG.md` section with `python3 scripts/release_notes.py vX.Y.Z`.
 2. Confirm `pyproject.toml`, `uv.lock`, CLI, health, and OpenAPI all report
    `1.0.0`.
 3. Confirm every automated check above passed for the exact commit to tag.
