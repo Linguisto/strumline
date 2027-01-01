@@ -3,7 +3,7 @@
 # ---------------------------------------------------------------------------
 # Stage 1: builder — install deps at /app so the venv path matches runtime
 # ---------------------------------------------------------------------------
-FROM python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d AS builder
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS builder
 
 # Build directly at /app so shebang paths in the venv are already correct
 # when copied into the runtime stage — no relocation needed.
@@ -27,7 +27,7 @@ RUN uv sync --locked --no-dev
 # ---------------------------------------------------------------------------
 # Stage 2: shared runtime base
 # ---------------------------------------------------------------------------
-FROM python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d AS runtime-base
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS runtime-base
 
 ARG UID=10001
 ARG GID=10001
